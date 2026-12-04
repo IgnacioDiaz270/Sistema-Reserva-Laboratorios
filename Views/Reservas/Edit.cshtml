@@ -1,0 +1,54 @@
+@model Prueba3_ReservaLaboratorios_Base.Models.ReservaLaboratorio
+
+@{
+    ViewData["Title"] = "Editar reserva";
+}
+
+<h1>Editar reserva</h1>
+
+<form asp-action="Edit" method="post">
+    <input asp-for="Id" type="hidden" />
+    <div asp-validation-summary="ModelOnly" class="validation"></div>
+
+    <div>
+        <label asp-for="Solicitante"></label>
+        <input asp-for="Solicitante" />
+        <span asp-validation-for="Solicitante" class="validation"></span>
+    </div>
+
+    <div>
+        <label asp-for="Laboratorio"></label>
+        <input asp-for="Laboratorio" />
+        <span asp-validation-for="Laboratorio" class="validation"></span>
+    </div>
+
+    <div>
+        <label asp-for="FechaReserva"></label>
+        <input asp-for="FechaReserva" type="date" />
+        <span asp-validation-for="FechaReserva" class="validation"></span>
+    </div>
+
+    <div>
+        <label asp-for="Bloque"></label>
+        <input asp-for="Bloque" type="number" />
+        <span asp-validation-for="Bloque" class="validation"></span>
+    </div>
+
+    <div>
+        <label asp-for="Motivo"></label>
+        <textarea asp-for="Motivo"></textarea>
+        <span asp-validation-for="Motivo" class="validation"></span>
+    </div>
+
+    <div>
+        <label asp-for="Confirmada"></label>
+        <input asp-for="Confirmada" />
+    </div>
+
+    <button class="btn" type="submit">Guardar cambios</button>
+    <a asp-action="Index">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

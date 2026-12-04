@@ -1,0 +1,19 @@
+@model Prueba3_ReservaLaboratorios_Base.Models.ReservaLaboratorio
+
+@{
+    ViewData["Title"] = "Detalle";
+}
+
+<h1>Detalle de reserva</h1>
+
+<dl>
+    <dt>Solicitante</dt><dd>@Model.Solicitante</dd>
+    <dt>Laboratorio</dt><dd>@Model.Laboratorio</dd>
+    <dt>Fecha</dt><dd>@Model.FechaReserva.ToString("dd-MM-yyyy")</dd>
+    <dt>Bloque</dt><dd>@Model.Bloque</dd>
+    <dt>Motivo</dt><dd>@Model.Motivo</dd>
+    <dt>Confirmada</dt><dd>@(Model.Confirmada ? "Sí" : "No")</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.Id">Editar</a> |
+<a asp-action="Index">Volver</a>

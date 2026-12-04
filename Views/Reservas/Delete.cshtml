@@ -1,0 +1,22 @@
+@model Prueba3_ReservaLaboratorios_Base.Models.ReservaLaboratorio
+
+@{
+    ViewData["Title"] = "Eliminar";
+}
+
+<h1>Eliminar reserva</h1>
+
+<p>¿Confirma que desea eliminar esta reserva?</p>
+
+<dl>
+    <dt>Solicitante</dt><dd>@Model.Solicitante</dd>
+    <dt>Laboratorio</dt><dd>@Model.Laboratorio</dd>
+    <dt>Fecha</dt><dd>@Model.FechaReserva.ToString("dd-MM-yyyy")</dd>
+    <dt>Bloque</dt><dd>@Model.Bloque</dd>
+</dl>
+
+<form asp-action="Delete" method="post">
+    <input asp-for="Id" type="hidden" />
+    <button class="btn danger" type="submit">Confirmar eliminación</button>
+    <a asp-action="Index">Cancelar</a>
+</form>

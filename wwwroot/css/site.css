@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+    color: #1f2937;
+}
+.navbar {
+    background: #17365d;
+    padding: 14px 24px;
+}
+.navbar a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+.container {
+    max-width: 1000px;
+    margin: 28px auto;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 8px;
+}
+th {
+    background: #d9e7f5;
+}
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 4px 0 10px 0;
+}
+input[type=checkbox] {
+    width: auto;
+}
+.btn {
+    display: inline-block;
+    background: #1f4e78;
+    color: white;
+    border: 0;
+    padding: 8px 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.danger { background: #b91c1c; }
+.validation, .alert-error { color: #b91c1c; }
+.alert-success { background: #dcfce7; padding: 10px; margin-bottom: 12px; }
+.alert-error { background: #fee2e2; padding: 10px; margin-bottom: 12px; }
